@@ -119,16 +119,53 @@ uv run marimo edit notebooks/02_data_quality.py
 
 # Analyses business (KPIs, géographie, logistique, catégories, paiements, etc.)
 uv run marimo edit notebooks/03_analytics.py
-
+```
 
 **Note** : pour exécuter en mode run, utilisez l’environnement uv :
 ```bash
 uv run marimo run notebooks/02_data_quality.py
 ```
+
 ## 📘 Documentation Silver
 
 Voir [SILVER_PROCESS.md](SILVER_PROCESS.md) pour le détail des transformations et exemples.
+
+## 📥 Téléchargement des données (résumé)
+
+### Méthode 1 — Manuel (recommandé)
+1. Télécharger le dataset : https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+2. Décompresser dans `data/raw/`.
+
+### Méthode 2 — API Kaggle
+1. Créer le token sur https://www.kaggle.com/settings/account
+2. Placer `kaggle.json` dans `~/.kaggle/` (permissions 600)
+3. Lancer :
+	```bash
+	uv run python scripts/download_kaggle_data.py
+	```
+
+### Méthode 3 — Script interactif
+```bash
+bash scripts/manual_download.sh
 ```
+
+### Fichiers attendus (9 CSV)
+- olist_customers_dataset.csv
+- olist_geolocation_dataset.csv
+- olist_order_items_dataset.csv
+- olist_order_payments_dataset.csv
+- olist_order_reviews_dataset.csv
+- olist_orders_dataset.csv
+- olist_products_dataset.csv
+- olist_sellers_dataset.csv
+- product_category_name_translation.csv
+
+## 🧾 Résumé du livrable
+
+- Architecture médaillon Bronze/Silver/Gold
+- ETL Python + validation Pandera
+- Notebooks Marimo : exploration, qualité, analyses business
+- Modèle Gold : dimensions + faits pour analyses
 
 ## 📊 Analyses SQL
 
@@ -212,8 +249,4 @@ Ce projet est sous licence MIT.
 ## 📧 Contact
 
 **Mariam** - Data Engineer  
-[Votre LinkedIn] | [Votre Email]
-
 ---
-
-⭐ Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile !
