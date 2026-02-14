@@ -1,0 +1,22 @@
+# Requirements pour Streamlit Cloud
+# Généré depuis pyproject.toml pour déploiement
+
+# Core dependencies
+pandas>=2.1.0
+streamlit>=1.54.0
+plotly>=5.18.0
+sqlalchemy>=2.0.0
+
+# Data validation
+pandera>=0.18.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+loguru>=0.7.0
+pyarrow>=14.0.0
+
+# Visualization
+seaborn>=0.13.0
+matplotlib>=3.8.0
