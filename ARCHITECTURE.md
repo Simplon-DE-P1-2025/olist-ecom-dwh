@@ -373,5 +373,3 @@ Le modèle dimensionnel Gold supporte:
 - [Modern Data Stack](https://www.getdbt.com/analytics-engineering/modular-data-modeling-technique/)
 
 ---
-
-

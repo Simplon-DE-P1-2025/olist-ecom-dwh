@@ -1,6 +1,7 @@
 # 🛒 Olist E-commerce Data Warehouse & Analytics
 
 Data Warehouse en architecture médaillon (Bronze/Silver/Gold) pour l'analyse du dataset e-commerce brésilien Olist.
+Dashboard en ligne : https://olist-ecom-dwh-simplon.streamlit.app/
 
 ## 📊 Aperçu du projet
 
