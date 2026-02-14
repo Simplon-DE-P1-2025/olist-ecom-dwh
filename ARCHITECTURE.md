@@ -374,4 +374,4 @@ Le modèle dimensionnel Gold supporte:
 
 ---
 
-Créé avec ❤️ pour l'excellence en Data Engineering
+
